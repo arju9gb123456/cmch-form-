@@ -11,8 +11,9 @@
 //  Anon key public rakhna safe hai — data RLS policies se protected hai.
 // ============================================================
 window.APP_CONFIG = {
-  SUPABASE_URL: "",
-  SUPABASE_ANON_KEY: "",
+  SUPABASE_URL: "https://maonfnbfsaejypgogrgb.supabase.co",
+  // Sirf "anon public" key — service_role / sb_secret key yahan KABHI mat daalna
+  SUPABASE_ANON_KEY: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1hb25mbmJmc2FlanlwZ29ncmdiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTMzNDk3NjcsImV4cCI6MjEwODkyNTc2N30.X7i_m7CXfJ7qS8Ccr4mwGp82NyVjDdKqF8w3iDNelkI",
 
   // Sirf local demo mode ke liye admin password (Supabase mode me Supabase login use hota hai)
   LOCAL_ADMIN_PASSWORD: "admin123",
